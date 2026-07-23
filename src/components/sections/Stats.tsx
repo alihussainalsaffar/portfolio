@@ -11,7 +11,7 @@ export default function Stats() {
     <Section id="stats" className="py-20 md:py-24">
       <Reveal className="mb-10 text-center">
         <p className="font-mono text-[11px] uppercase tracking-[0.35em] text-zinc-500">
-          <span className="text-gradient font-semibold">11</span>
+          <span className="text-gradient font-semibold">10</span>
           <span className="mx-2 text-zinc-700">//</span>
           Player stats
         </p>
