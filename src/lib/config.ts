@@ -11,7 +11,7 @@ export const siteConfig = {
   nationality: "Bahraini",
   email: "ali.hussain.alsaffar01@gmail.com",
   phone: "+973 33731705",
-  url: "https://alialsaffar.dev", // update to the live deployment URL
+  url: "https://portfolio-lemon-two-ibxxivy201.vercel.app", // live deployment (Vercel)
 
   /**
    * GitHub integration — the GitHub Projects section pulls live
