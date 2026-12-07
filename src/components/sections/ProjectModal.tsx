@@ -168,6 +168,25 @@ export default function ProjectModal({
                 </div>
               </div>
 
+              {project.demos && project.demos.length > 0 && (
+                <div>
+                  <DossierLabel icon={ExternalLink}>Live Demos — try them now</DossierLabel>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {project.demos.map((demo) => (
+                      <a
+                        key={demo.url}
+                        href={demo.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="glass flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs text-zinc-300 transition-colors hover:text-white"
+                      >
+                        <ExternalLink size={13} /> {demo.label}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Brief */}
               <div>
                 <DossierLabel icon={Swords}>Mission Brief</DossierLabel>

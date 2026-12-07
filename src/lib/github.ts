@@ -32,6 +32,12 @@ const FEATURED_ELSEWHERE = new Set([
   "bomberman-dom",
   "network-threat-classification",
   "real-time-forum",
+  "multiplayer-fps",
+  "smart-road",
+  "rt",
+  "localhost",
+  "0-shell",
+  "twenty-forty-eight",
 ]);
 
 /** Piscine / single-exercise repos — too small to represent the work. */
@@ -42,6 +48,14 @@ const EXCLUDE = new Set([
   "go-reloaded",
   "push-swap",
   "lem-in",
+  "piscine-js",
+  "piscine-rust",
+  "piscine-flutter",
+  "ascii-art-fs",
+  "ascii-art-output",
+  "math-skills",
+  "guess-it-1",
+  "localhost-explained",
 ]);
 
 /**
@@ -50,6 +64,14 @@ const EXCLUDE = new Set([
  * listed here still appear, ranked after these by most-recently pushed.
  */
 const PRIORITY = [
+  "sky-map",
+  "quizz-app",
+  "movie-list",
+  "map-markers",
+  "secure-notes",
+  "atm-management-system",
+  "groupie-tracker-filters",
+  "real-time-forum-typing-in-progress",
   "mini-framework",
   "treasure-tower",
   "car-rental-database",
@@ -89,9 +111,9 @@ export async function getGitHubRepos(): Promise<GitHubRepo[] | null> {
     };
 
     return repos
-      .filter((r) => !r.fork && !EXCLUDE.has(r.name) && !FEATURED_ELSEWHERE.has(r.name))
+      .filter((r) => !r.fork && !EXCLUDE.has(r.name) && !FEATURED_ELSEWHERE.has(r.name) && !r.name.endsWith("-download"))
       .sort((a, b) => rank(a.name) - rank(b.name))
-      .slice(0, 9);
+      .slice(0, 12);
   } catch {
     return null;
   }

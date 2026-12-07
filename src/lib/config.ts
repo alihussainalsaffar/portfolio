@@ -6,7 +6,7 @@ export const siteConfig = {
   name: "Ali Hussain Alsaffar",
   firstName: "Ali",
   initials: "AH",
-  role: "Software Engineer · Game / Web / iOS Developer",
+  role: "Software Engineer · Web / Mobile / Game Developer",
   location: "Manama, Bahrain",
   nationality: "Bahraini",
   email: "ali.hussain.alsaffar01@gmail.com",
@@ -22,7 +22,7 @@ export const siteConfig = {
 
   links: {
     github: "https://github.com/alihussainalsaffar",
-    linkedin: "https://www.linkedin.com/in/ali-alsaffar",
+    linkedin: "https://www.linkedin.com/in/ali-hussain-alsaffar/",
     cv: "/cv.pdf", // Ali_Alsaffar_CV.pdf lives in public/
   },
 } as const;

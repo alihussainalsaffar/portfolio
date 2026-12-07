@@ -43,12 +43,14 @@ export default function GitHubGrid({ repos }: { repos: GitHubRepo[] | null }) {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {repos.map((repo, i) => (
             <Reveal key={repo.id} delay={0.05 * (i % 3)}>
-              <a
-                href={repo.html_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="glass group flex h-full flex-col rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-white/20"
-              >
+              <div className="glass group relative flex h-full flex-col rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-white/20">
+                <a
+                  href={repo.html_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${repo.name} on GitHub`}
+                  className="absolute inset-0 rounded-2xl"
+                />
                 <div className="flex items-start justify-between gap-3">
                   <span className="flex items-center gap-2.5 font-mono text-sm font-semibold text-white">
                     <SiGithub className="text-zinc-500" />
@@ -95,8 +97,18 @@ export default function GitHubGrid({ repos }: { repos: GitHubRepo[] | null }) {
                   <span className="flex items-center gap-1">
                     <GitFork size={12} /> {repo.forks_count}
                   </span>
+                  {repo.homepage && (
+                    <a
+                      href={repo.homepage}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="relative z-10 ml-auto rounded-full border border-neon-cyan/30 px-2.5 py-0.5 text-neon-cyan transition-colors hover:bg-neon-cyan/10"
+                    >
+                      Live demo ↗
+                    </a>
+                  )}
                 </div>
-              </a>
+              </div>
             </Reveal>
           ))}
         </div>

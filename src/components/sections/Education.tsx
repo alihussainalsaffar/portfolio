@@ -56,14 +56,14 @@ export default function Education() {
                     strokeWidth="6"
                     strokeLinecap="round"
                     initial={{ pathLength: 0 }}
-                    whileInView={{ pathLength: 3.67 / 4 }}
+                    whileInView={{ pathLength: 3.63 / 4 }}
                     viewport={{ once: true }}
                     transition={{ duration: 1.6, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
                   />
                 </svg>
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
                   <span className="font-display text-lg font-bold text-white">
-                    <Counter to={3.67} decimals={2} />
+                    <Counter to={3.63} decimals={2} />
                   </span>
                   <span className="font-mono text-[8px] tracking-[0.2em] text-zinc-500">
                     GPA / 4.00
@@ -111,7 +111,7 @@ export default function Education() {
                 <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-600">
                   Expected Graduation
                 </span>
-                <span className="text-sm text-zinc-300">2027</span>
+                <span className="text-sm text-zinc-300">April 2027</span>
               </div>
               <div className="flex justify-between">
                 <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-600">

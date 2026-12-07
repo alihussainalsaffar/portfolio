@@ -27,6 +27,8 @@ const PROJECT_ICONS: Record<string, typeof Gamepad2> = {
   "bomberman-dom": Bomb,
   "network-threat-classification": BrainCircuit,
   "real-time-forum": MessagesSquare,
+  "flutter-apps": Smartphone,
+  "phishguard-arena": BrainCircuit,
 };
 
 /** Stylized cover art: gradient field + grid + oversized sigil. */
@@ -48,17 +50,30 @@ export function ProjectArt({
         className
       )}
     >
-      <div className="bg-grid absolute inset-0 opacity-60 [background-size:32px_32px]" />
+      {project.cover ? (
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={project.cover}
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 h-full w-full object-cover opacity-90 transition-transform duration-700 group-hover:scale-[1.04]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-1/80 via-transparent to-transparent" />
+        </>
+      ) : (
+        <div className="bg-grid absolute inset-0 opacity-60 [background-size:32px_32px]" />
+      )}
       <div
         className="absolute -right-8 -top-10 h-64 w-64 rounded-full blur-[80px]"
         style={{ backgroundColor: `${project.accent}30` }}
       />
-      <Icon
+      {!project.cover && <Icon
         size={iconSize}
         strokeWidth={1.1}
         className="absolute bottom-4 right-5 text-white/[0.13] transition-transform duration-700 group-hover:scale-110 group-hover:-rotate-6"
         aria-hidden
-      />
+      />}
       {/* Scanline sweep on hover */}
       <div className="absolute inset-0 overflow-hidden opacity-0 transition-opacity duration-500 group-hover:opacity-100">
         <div className="animate-scan h-1/3 w-full bg-gradient-to-b from-transparent via-white/[0.06] to-transparent" />
