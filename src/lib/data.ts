@@ -715,7 +715,7 @@ const allProjects: Project[] = [
       "A hard performance budget forces the most creative solutions.",
     ],
     media: [],
-    links: { github: `${GH}/bomberman-dom` },
+    links: { github: `${GH}/bomberman-dom`, live: "https://bomberman-dom-tqft.onrender.com" },
     stats: [
       { label: "Perf", value: "60 FPS in DOM" },
       { label: "Players", value: "2–4 online" },
@@ -800,7 +800,7 @@ const allProjects: Project[] = [
       "Small, explicit state beats clever abstractions for a live UI.",
     ],
     media: [],
-    links: { github: `${GH}/real-time-forum` },
+    links: { github: `${GH}/real-time-forum`, live: "https://real-time-forum-4ffa.onrender.com" },
     stats: [
       { label: "Backend", value: "Go" },
       { label: "Client", value: "Vanilla JS SPA" },

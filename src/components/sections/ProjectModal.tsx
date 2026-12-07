@@ -187,6 +187,12 @@ export default function ProjectModal({
                 </div>
               )}
 
+              {[project.links.live, ...(project.demos ?? []).map((d) => d.url)].some((u) => u?.includes("onrender.com")) && (
+                <p className="-mt-5 font-mono text-[11px] text-zinc-500">
+                  Hosted on a free server — the first load can take up to a minute while it wakes up.
+                </p>
+              )}
+
               {/* Brief */}
               <div>
                 <DossierLabel icon={Swords}>Mission Brief</DossierLabel>
